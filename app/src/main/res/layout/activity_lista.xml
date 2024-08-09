@@ -7,34 +7,39 @@
     android:layout_height="match_parent"
     tools:context=".ListaActivity">
 
-    <RelativeLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:paddingBottom="10dp"
-        android:paddingLeft="10dp"
-        android:paddingRight="10dp"
-        android:paddingTop="10dp">
-        <Button
-            android:id="@+id/btnNuevo"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/nuevo" />
-        <TextView
-            android:paddingTop="16dp"
-            android:id="@+id/lblDisponibles"
-            android:layout_below="@id/btnNuevo"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="CONTACTOS DISPONIBLES"
-            android:textSize="20dp"
-            android:gravity="center"/>
-        <ListView
-            android:id="@android:id/list"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:paddingTop="20dp"
-            android:layout_below="@id/lblDisponibles"/>
-    </RelativeLayout>
+    <Button
+        android:id="@+id/btnNuevo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/nuevo"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/myColor"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="10dp"/>
+
+    <TextView
+        android:id="@+id/lblDisponibles"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="CONTACTOS DISPONIBLES"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnNuevo" />
+
+    <ListView
+        android:id="@android:id/list"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/lblDisponibles"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
